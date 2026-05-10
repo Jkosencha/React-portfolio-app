@@ -1,5 +1,3 @@
-// export default App;
-
 import { useState, useEffect } from "react";
 import Navbar from "./components/Navbar";
 import Hero from "./components/Hero";
@@ -10,7 +8,6 @@ import initialProjects from "./data/projects";
 
 function App() {
 
-  // Load saved projects from localStorage
   const [projects, setProjects] = useState(() => {
     const savedProjects = localStorage.getItem("projects");
 
@@ -21,7 +18,6 @@ function App() {
 
   const [search, setSearch] = useState("");
 
-  // Save projects whenever they change
   useEffect(() => {
     localStorage.setItem("projects", JSON.stringify(projects));
   }, [projects]);
